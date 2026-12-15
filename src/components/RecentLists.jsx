@@ -16,10 +16,10 @@ const RecentLists = () => {
   }, []);
 
   const recentProjects = [
+    { date: "AI/ML", title: "LLM From Scratch", link: "https://github.com/bankarharidas/llm_from_scratch" },
     { date: "AI/ML", title: "HAR.ai - Human Activity Recognition", link: "https://github.com/bankarharidas" },
     { date: "Web", title: "Apna College Web Dev", link: "https://github.com/bankarharidas/apna-college-web-dev" },
     { date: "AI/ML", title: "Handwritten Digit Recognition AI", link: "https://github.com/bankarharidas/Handwritten-Digit-Recognition-AI" },
-    { date: "Tool", title: "YT Download", link: "https://github.com/bankarharidas/Yt-dowload" },
   ];
 
   return (

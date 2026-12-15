@@ -57,6 +57,34 @@ export const education = [
 
 export const projects = [
   {
+    title: "LLM From Scratch",
+    tech: ["Python", "PyTorch", "RoPE", "RMSNorm", "SwiGLU", "KV-Cache"],
+    description: [
+      <>
+        Built a{" "}
+        <span className="text-text-primary font-medium">
+          Generative Pretrained Transformer (GPT)
+        </span>{" "}
+        from first principles in PyTorch, progressing from single neurons and
+        causal self-attention to a modern autoregressive LLM.
+      </>,
+      <>
+        Implemented{" "}
+        <span className="text-accent-1 font-semibold">
+          RoPE, RMSNorm, SwiGLU, and KV-Cache
+        </span>{" "}
+        alongside a custom Byte-Level BPE tokenizer and multi-strategy sampling
+        for fast inference.
+      </>,
+    ],
+    date: "Aug 2026",
+    githubLink: "https://github.com/bankarharidas/llm_from_scratch",
+    liveLink: "https://github.com/bankarharidas/llm_from_scratch",
+    category: "AI / ML",
+    icon: <SiPython size={24} className="text-accent-1" />,
+    image: "/llm-from-scratch.png",
+  },
+  {
     title: "HAR.ai - Human Activity Recognition",
     tech: ["Python", "Flask", "MediaPipe", "TensorFlow", "LSTM", "OpenCV"],
     description: [
@@ -147,39 +175,6 @@ export const projects = [
       "https://github.com/bankarharidas/Handwritten-Digit-Recognition-AI",
     category: "AI / ML",
     icon: <FaCode size={24} className="text-accent-1" />,
-    image: null,
-  },
-  {
-    title: "YT Download",
-    tech: ["Python", "yt-dlp", "Flask", "HTML5", "CSS3"],
-    description: [
-      <>
-        Developed a{" "}
-        <span className="text-text-primary font-medium">
-          YouTube video downloader web app
-        </span>{" "}
-        that lets users paste a URL and download videos in their preferred
-        quality.
-      </>,
-      <>
-        Powered by <span className="text-accent-1 font-semibold">yt-dlp</span>{" "}
-        under the hood with a clean{" "}
-        <span className="text-text-primary font-medium">Flask backend</span>{" "}
-        handling download requests and file streaming.
-      </>,
-      <>
-        Features a{" "}
-        <span className="text-text-primary font-medium">
-          simple, responsive UI
-        </span>{" "}
-        for a frictionless download experience.
-      </>,
-    ],
-    date: "2025",
-    githubLink: "https://github.com/bankarharidas/Yt-dowload",
-    liveLink: "https://github.com/bankarharidas/Yt-dowload",
-    category: "Tool",
-    icon: <FaNodeJs size={24} className="text-accent-1" />,
     image: null,
   },
 ];
